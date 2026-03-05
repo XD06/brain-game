@@ -1,0 +1,5 @@
+{
+  "name": "Skyscraper Logic",
+  "description": "A spatial reasoning puzzle game where you build city skylines based on visibility clues.",
+  "requestFramePermissions": []
+}
